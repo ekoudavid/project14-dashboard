@@ -62,7 +62,7 @@ c2.metric("SARIMA baseline, 2023 error", f"{table.loc['SARIMA', 'Test mean MAPE'
 c3.metric("Arrivals in 2023", f"{int(data.loc[data.year == 2023, 'air_arrivals'].sum()):,}")
 c4.metric("2023 vs 2019", f"{data.loc[data.year == 2023, 'air_arrivals'].sum() / data.loc[data.year == 2019, 'air_arrivals'].sum() * 100:.0f}%")
 
-tab1, tab2, tab3, tab4 = st.tabs(["Forecast vs actual", "Model comparison", "Next 12 months", "Data"])
+tab1, tab2, tab3, tab5, tab4 = st.tabs(["Forecast vs actual", "Model comparison", "Next 12 months", "Tourist arrivals 2026–27", "Data"])
 
 # ---------------- Tab 1 ----------------
 with tab1:
@@ -123,3 +123,32 @@ with tab3:
 with tab4:
     st.dataframe(data, use_container_width=True, hide_index=True)
     st.download_button("Download the merged dataset (CSV)", data.to_csv(index=False), "tourism_monthly_merged.csv", "text/csv")
+
+# ---------------- Tab 5: official tourist arrivals, 2026-2027 ----------------
+with tab5:
+    ta = pd.read_csv(PROC / "mtwa_tourist_arrivals_monthly_2021_2025.csv")
+    ta["date"] = pd.to_datetime(ta.month)
+    tf = pd.read_csv(RES / "tourists_forecast_2026_2027.csv", parse_dates=["month"])
+    bs = pd.read_csv(RES / "tourists_backtest_2025_summary.csv", index_col=0)
+    st.markdown("**Extension.** Official monthly tourist arrivals at all entry points (Ministry of Tourism, Statistical Abstract 2025, "
+                "Table 27; UBOS and MIA), January 2021 to December 2025. The SVR model from the main study, trained only on data to "
+                "December 2025, forecasts 2026 (tested horizon) and 2027 (indicative: 13-24 months ahead, wider range).")
+    k1, k2, k3, k4 = st.columns(4)
+    k1.metric("2025 actual", f"{ta.loc[ta.month.str.startswith('2025'), 'tourist_arrivals'].sum():,}")
+    k2.metric("2026 forecast", f"{tf.loc[tf.month.dt.year == 2026, 'forecast'].sum():,.0f}")
+    k3.metric("2027 forecast (indicative)", f"{tf.loc[tf.month.dt.year == 2027, 'forecast'].sum():,.0f}")
+    k4.metric("2025 backtest error (MAPE)", f"{bs.loc['SVR (past arrivals)', 'MAPE %']:.1f}%",
+              help=f"Seasonal naive: {bs.loc['Seasonal naive (same month 2024)', 'MAPE %']:.1f}%")
+    fig5 = go.Figure()
+    fig5.add_trace(go.Scatter(x=ta.date, y=ta.tourist_arrivals, name="Actual (MTWA)", line=dict(color=DARK, width=3)))
+    for status, fill, col, dash in [("tested horizon", "rgba(42,111,219,0.18)", BLUE, "solid"), ("indicative", "rgba(224,165,38,0.18)", GOLD, "dash")]:
+        f = tf[tf.status == status]
+        fig5.add_trace(go.Scatter(x=list(f.month) + list(f.month[::-1]), y=list(f.upper_80) + list(f.lower_80[::-1]),
+                                  fill="toself", fillcolor=fill, line=dict(width=0), name=f"Range ({status})"))
+        fig5.add_trace(go.Scatter(x=f.month, y=f.forecast, name=f"SVR forecast ({status})", line=dict(color=col, width=2, dash=dash)))
+    fig5.update_layout(height=430, margin=dict(l=10, r=10, t=30, b=10), yaxis_title="Tourist arrivals per month", legend=dict(orientation="h", y=-0.15))
+    st.plotly_chart(fig5, use_container_width=True)
+    st.caption("Check: the forecast for January-June 2026 is about 12% above the published first-half total (739,815), "
+               "because 2026's shocks (election period, Gulf airspace closures, Ebola and the US travel advisory) pulled arrivals below trend.")
+    show = tf.copy(); show["month"] = show.month.dt.strftime("%b %Y")
+    st.dataframe(show[["month", "forecast", "lower_80", "upper_80", "status"]].round(0), use_container_width=True, hide_index=True)

@@ -1,0 +1,4 @@
+,MAPE %,bias %,2025 total
+SVR (past arrivals),14.9,7.4,1742957.3
+Seasonal naive (same month 2024),15.9,-15.0,1371895.0
+Actual 2025,,,1642215.0
