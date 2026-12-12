@@ -1,0 +1,7 @@
+month,origin,forecast,actual,pct_error,inside_80
+Jan 2026,Dec 2025,115501,67570,70.9,False
+Feb 2026,Jan 2026,76538,90007,-15.0,False
+Mar 2026,Feb 2026,105049,85020,23.6,False
+Apr 2026,Mar 2026,84570,94320,-10.3,True
+Aug 2026,Jul 2026,101184,88270,14.6,True
+Sep 2026,Aug 2026,86307,79386,8.7,True

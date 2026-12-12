@@ -1,0 +1,17 @@
+model,MAPE h=1,MAPE h=3,MAPE h=6,MAPE h=12,Mean MAPE
+SARIMA,12.9,12.9,13.0,12.4,12.8
+"Ensemble (weighted top 3, in-sample)",9.1,13.1,16.4,16.9,13.9
+Ensemble (mean of top 3),9.1,13.9,18.6,19.9,15.4
+LSTM (history only),9.7,14.7,22.0,29.4,19.0
+GRU (history only),9.8,20.4,25.5,21.9,19.4
+SVR (history only),13.5,18.4,15.9,37.1,21.2
+GRU (+ Trends & FX),12.7,18.1,26.0,31.9,22.2
+LSTM (+ Trends & FX),12.0,15.0,24.6,38.5,22.5
+SVR (+ Trends & FX),13.8,19.1,18.5,40.0,22.8
+Naive,11.3,15.6,22.9,41.6,22.8
+Random Forest (history only),12.9,19.2,26.5,45.0,25.9
+Random Forest (+ Trends & FX),13.3,23.5,24.7,46.3,27.0
+XGBoost (history only),13.4,29.2,19.4,47.7,27.4
+XGBoost (+ Trends & FX),13.9,31.0,19.1,47.6,27.9
+Prophet,17.4,29.3,41.8,57.7,36.6
+Seasonal naive,41.6,41.6,41.6,41.6,41.6

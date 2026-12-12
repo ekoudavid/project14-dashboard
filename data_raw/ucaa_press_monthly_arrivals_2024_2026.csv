@@ -1,0 +1,24 @@
+month,air_arrivals,status,source
+2024-01,99216,published,https://www.monitor.co.ug/uganda/news/national/entebbe-records-second-highest-passenger-traffic-in-a-month-4529020
+2024-04,82247,published,https://caa.go.ug/entebbe-international-airport-sees-significant-passenger-and-cargo-growth-in-april-2024/
+2024-07,100767,published,https://allafrica.com/stories/202409170033.html
+2024-08,104646,published,https://monitor.co.ug/uganda/news/national/entebbe-flies-to-new-heights-with-over-200-000-passengers-in-august-says-ucaa-4765978
+2024-09,100350,published,https://www.pulse.ug/business/domestic/entebbe-airport-sees-180k-passengers-in-september-cargo-volumes-surge/fyt5c3y
+2024-11,91867,published,https://allafrica.com/stories/202412190328.html
+2025-01,104160,derived,"Q1 2025 arrivals 260,434 (UCAA via https://ubc.go.ug/?p=23590) minus Feb and Mar 2025"
+2025-02,73524,published,https://ubc.go.ug/?p=22519
+2025-03,82750,published,"https://businessfocus.co.ug/?p=83091 (UCAA revised figure; March 2025 press release gave 83,661)"
+2025-04,93194,published,https://businessfocus.co.ug/?p=77808
+2025-05,97568,published,https://allafrica.com/stories/202507170167.html
+2025-06,106583,published,https://allafrica.com/stories/202507170167.html
+2025-07,119127,published,https://caa.go.ug/entebbe-international-airport-records-highest-ever-monthly-passenger-traffic-in-july-2025/
+2025-08,116507,published,https://caa.go.ug/ugandas-entebbe-airport-achieves-record-passenger-cargo-growth/
+2025-09,105043,published,https://www.pulse.ug/story/entebbe-sees-steady-passenger-traffic-despite-slight-dip-from-august-2025103012242974673
+2025-12,121687,published,https://caa.go.ug/entebbe-international-airport-registered-record-traffic-in-december-2025/
+2026-01,67570,published,https://caa.go.ug/entebbe-international-airport-registered-record-traffic-in-december-2025/
+2026-02,90007,published,https://ubc.go.ug/?p=22519
+2026-03,85020,published,https://businessfocus.co.ug/?p=83091
+2026-04,94320,published,https://businessfocus.co.ug/?p=83091
+2026-07,86586,published,https://atcnews.org/aerotrail-africa-entebbe-international-airport-july-2026-performance/
+2026-08,88270,published,https://nilepost.co.ug/news/370460/entebbe-airport-passenger-traffic-rises-in-august
+2026-09,79386,published,https://softpower.ug/entebbe-airport-handles-153968-passengers-as-cargo-traffic-grows/

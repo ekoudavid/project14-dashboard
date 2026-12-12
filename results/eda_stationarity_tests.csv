@@ -1,0 +1,6 @@
+series,n,ADF stat,ADF p,KPSS stat,KPSS p,verdict
+"log, 2014–2019",72,1.56,0.998,1.352,0.01,non-stationary
+"log, 1st difference, 2014–2019",71,-2.467,0.124,0.209,0.1,mixed
+"log, seasonal difference (12), 2014–2019",60,-2.859,0.05,0.569,0.026,non-stationary
+"log, seasonal + 1st difference, 2014–2019",59,-13.786,0.0,0.013,0.1,stationary
+"log, 2014–2023 (incl. COVID-19)",120,-3.967,0.002,0.167,0.1,stationary

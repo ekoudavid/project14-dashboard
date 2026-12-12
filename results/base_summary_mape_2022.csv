@@ -1,0 +1,5 @@
+model,MAPE h=1,MAPE h=3,MAPE h=6,MAPE h=12,Mean MAPE
+SARIMA,12.9,12.9,13.0,12.4,12.8
+Naive,11.3,15.6,22.9,41.6,22.8
+Prophet,17.4,29.3,41.8,57.7,36.6
+Seasonal naive,41.6,41.6,41.6,41.6,41.6

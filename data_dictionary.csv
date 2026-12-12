@@ -1,0 +1,68 @@
+file,variable,type,unit,description
+ucaa_entebbe_intl_passengers_monthly_2014_2023.csv,year,integer,calendar year,
+ucaa_entebbe_intl_passengers_monthly_2014_2023.csv,month,text,JAN-DEC,
+ucaa_entebbe_intl_passengers_monthly_2014_2023.csv,month_num,integer,1-12,
+ucaa_entebbe_intl_passengers_monthly_2014_2023.csv,departures_enplaned,integer,passengers,International passengers boarding (embarking) at Entebbe
+ucaa_entebbe_intl_passengers_monthly_2014_2023.csv,arrivals_deplaned,integer,passengers,International passengers disembarking at Entebbe - proposed forecasting target
+ucaa_entebbe_intl_passengers_monthly_2014_2023.csv,total_passengers,integer,passengers,departures + arrivals (derived)
+tourist_arrivals_annual_2006_2025.csv,tourist_arrivals,integer,persons,"International (non-resident) tourist arrivals, all entry points"
+tourist_arrivals_annual_2006_2025.csv,precision,text,,'exact' or 'rounded to thousand'
+tourist_arrivals_annual_2006_2025.csv,source,text,,Publication the value was taken from
+tourism_receipts_usd_annual_2010_2019.csv,receipts_usd,integer,current US$,International tourism receipts
+mtwa_tourist_arrivals_monthly_2016.csv,africa / overseas / all_tourists,integer,persons,Tourist arrivals by origin region; all_tourists = africa + overseas
+ubos_total_arrivals_all_entry_points_monthly_2020_2021.csv,total_arrivals,integer,persons,"All arrivals, all purposes, all entry points"
+ucaa_press_monthly_2024_2025_partial.csv,arrivals / departures / total_passengers,integer,passengers,As reported in press releases
+tourism_monthly_merged.csv,date,text,YYYY-MM,Month (one row per month Jan 2014 - Jul 2025)
+tourism_monthly_merged.csv,air_arrivals,integer,passengers,Forecasting target: international arrivals at Entebbe (UCAA); blank where not yet obtained
+tourism_monthly_merged.csv,air_source,text,,UCAA Table D.2 or UCAA press release
+tourism_monthly_merged.csv,split,text,,"train (2014-2021), validation (2022), test (2023), extra check (press months 2024-25), missing - request from UCAA"
+tourism_monthly_merged.csv,covid_period,0/1,,1 for Mar 2020 - Dec 2021
+tourism_monthly_merged.csv,airport_closed,0/1,,1 for Apr - Sep 2020 (arrivals under 7000)
+tourism_monthly_merged.csv,peak_month,0/1,,"1 for July, August and December"
+tourism_monthly_merged.csv,tourist_arrivals_year_total,integer,persons,"Official tourist arrivals for the WHOLE year, repeated on each month - do not treat as a monthly value"
+tourism_monthly_merged.csv,receipts_usd_year_total,integer,current US$,"Tourism receipts for the whole year, repeated on each month (2014-2019 only)"
+tourism_monthly_merged.csv,mtwa_tourists_all / _africa / _overseas,integer,persons,Official monthly tourist arrivals (2016 only) - for validating the airport proxy
+tourism_monthly_merged.csv,ubos_all_arrivals,integer,persons,All arrivals at all entry points (2020-2021 only)
+google_trends_uganda_travel_monthly_2014_2025.csv,google_trends_uganda_travel,integer,0-100 index,"Google Trends interest, topic Uganda, Travel category, worldwide"
+exchange_rate_ugx_usd_monthly_2014_2025.csv,ugx_per_usd,float,UGX per USD,Monthly average official exchange rate (World Bank GEM)
+tourism_monthly_merged.csv,google_trends_uganda_travel,integer,0-100 index,Same-month Google Trends value; use only its lags as a predictor
+tourism_monthly_merged.csv,ugx_per_usd,float,UGX per USD,Same-month exchange rate; use only its lags as a predictor
+tourism_monthly_merged.csv,year,integer,calendar year,Year of the month
+tourism_monthly_merged.csv,month_num,integer,1-12,Month number
+tourism_monthly_merged.csv,month_name,text,Jan-Dec,Month name
+tourism_monthly_merged.csv,quarter,integer,1-4,Calendar quarter
+tourism_monthly_merged.csv,air_departures,integer,passengers,International departures from Entebbe (UCAA)
+tourism_monthly_merged.csv,air_total_passengers,integer,passengers,Arrivals plus departures
+tourism_monthly_merged.csv,tourist_arrivals_year_precision,text,,Whether the annual tourist figure is exact (MTWA) or rounded (World Bank)
+features.csv,date,text,YYYY-MM,Month
+features.csv,y,float,passengers,"Target used for modelling (air arrivals, COVID closure months set to missing)"
+features.csv,air_arrivals,integer,passengers,Original air arrivals
+features.csv,y_lag1,float,passengers,Arrivals 1 month earlier
+features.csv,y_lag2,float,passengers,Arrivals 2 months earlier
+features.csv,y_lag3,float,passengers,Arrivals 3 months earlier
+features.csv,y_lag12,float,passengers,Arrivals 12 months earlier (same month last year)
+features.csv,y_roll3,float,passengers,Mean of the previous 3 months
+features.csv,y_roll12,float,passengers,Mean of the previous 12 months
+features.csv,y_yoy_lag1,float,ratio,"Year-on-year growth, lagged 1 month"
+features.csv,month,integer,1-12,Calendar month
+features.csv,month_sin,float,-1 to 1,Sine of month (seasonality)
+features.csv,month_cos,float,-1 to 1,Cosine of month (seasonality)
+features.csv,quarter,integer,1-4,Calendar quarter
+features.csv,peak_month,0/1,,"1 for July, August and December"
+features.csv,covid_period,0/1,,1 for Mar 2020 - Dec 2021
+features.csv,airport_closed,0/1,,1 for Apr - Sep 2020
+features.csv,trend,integer,months,Month counter from the start of the series
+features.csv,gt_lag1,float,0-100 index,"Google Trends, 1 month earlier"
+features.csv,gt_lag12,float,0-100 index,"Google Trends, 12 months earlier"
+features.csv,gt_yoy_lag1,float,ratio,"Google Trends year-on-year change, lagged 1 month"
+features.csv,fx_lag1,float,UGX per USD,"Exchange rate, 1 month earlier"
+features.csv,fx_yoy_lag1,float,ratio,"Exchange-rate year-on-year change, lagged 1 month"
+features.csv,fx_yoy_lag6,float,ratio,"Exchange-rate year-on-year change, lagged 6 months"
+features.csv,split,text,,train / validation / test
+ucaa_press_monthly_arrivals_2024_2026.csv,month,text,YYYY-MM,Month
+ucaa_press_monthly_arrivals_2024_2026.csv,air_arrivals,integer,passengers,International arrivals at Entebbe from UCAA press releases and news reports
+ucaa_press_monthly_arrivals_2024_2026.csv,status,text,,"published, or derived (calculated from a published quarterly total)"
+ucaa_press_monthly_arrivals_2024_2026.csv,source,text,URL,Where the figure was published
+mtwa_tourist_arrivals_monthly_2021_2025.csv,month,text,YYYY-MM,Month
+mtwa_tourist_arrivals_monthly_2021_2025.csv,tourist_arrivals,integer,persons,"Official monthly tourist arrivals, all entry points"
+mtwa_tourist_arrivals_monthly_2021_2025.csv,source,text,,"MTWA Statistical Abstract 2025, Table 27 (UBOS, MIA)"

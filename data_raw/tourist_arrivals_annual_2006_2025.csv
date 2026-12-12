@@ -1,0 +1,21 @@
+year,tourist_arrivals,precision,source
+2006,539000,rounded to thousand,World Bank ST.INT.ARVL via IndexMundi
+2007,642000,rounded to thousand,World Bank ST.INT.ARVL via IndexMundi
+2008,844000,rounded to thousand,World Bank ST.INT.ARVL via IndexMundi
+2009,807000,rounded to thousand,World Bank ST.INT.ARVL via IndexMundi
+2010,946000,rounded to thousand,World Bank ST.INT.ARVL via IndexMundi
+2011,1151000,rounded to thousand,World Bank ST.INT.ARVL via IndexMundi
+2012,1196765,exact,MTWA statistics (non-resident arrivals) as reported by PML Daily
+2013,1206334,exact,MTWA statistics (non-resident arrivals) as reported by PML Daily
+2014,1266046,exact,MTWA statistics (non-resident arrivals) as reported by PML Daily
+2015,1302802,exact,MTWA statistics (non-resident arrivals) as reported by PML Daily
+2016,1322522,exact,MTWA Statistical Bulletin Vol 3 (2016)
+2017,1402000,rounded to thousand,World Bank ST.INT.ARVL via IndexMundi
+2018,1506000,rounded to thousand,World Bank ST.INT.ARVL via IndexMundi
+2019,1542620,exact,MTWA Tourism Statistical Abstract 2024
+2020,473085,exact,MTWA Tourism Statistical Abstract 2024
+2021,512945,exact,MTWA Tourism Statistical Abstract 2024
+2022,814508,exact,MTWA Tourism Statistical Abstract 2024
+2023,1274210,exact,MTWA Tourism Statistical Abstract 2024
+2024,1371895,exact,MoFPED June 2025 update / MTWA
+2025,1642215,exact,MTWA Statistical Abstract 2025 (summary page)

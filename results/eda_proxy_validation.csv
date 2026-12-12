@@ -1,0 +1,4 @@
+comparison,n,pearson_r
+"Monthly, 2016: air vs all tourists",12,0.64
+"Monthly, 2016: air vs overseas tourists",12,0.41
+"Annual, 2014–2023: air vs official tourists",10,0.82

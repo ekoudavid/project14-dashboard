@@ -1,0 +1,3 @@
+model,months checked,MAPE %,mean bias %,inside 80% range
+"SVR (history only), from Dec 2025",7,36.9,36.9,3 of 7
+Seasonal naive (same month 2025),7,25.5,19.1,—

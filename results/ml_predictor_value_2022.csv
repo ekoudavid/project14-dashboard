@@ -1,0 +1,4 @@
+model,history only,+ Trends & FX,change (pp)
+Random Forest,25.9,26.9,1.0
+XGBoost,27.4,27.9,0.5
+SVR,21.2,22.8,1.6

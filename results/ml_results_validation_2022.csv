@@ -1,0 +1,25 @@
+model,horizon,MAE,RMSE,MAPE_%
+Random Forest (+ Trends & FX),1,8191.0,9974.4,13.3
+Random Forest (+ Trends & FX),3,14267.0,16051.4,23.5
+Random Forest (+ Trends & FX),6,14782.3,16917.8,24.7
+Random Forest (+ Trends & FX),12,28876.9,32150.2,46.3
+Random Forest (history only),1,8005.1,9109.4,12.9
+Random Forest (history only),3,11936.5,13981.7,19.2
+Random Forest (history only),6,15970.3,17636.1,26.5
+Random Forest (history only),12,28285.9,29816.0,45.0
+SVR (+ Trends & FX),1,8468.0,10072.7,13.8
+SVR (+ Trends & FX),3,12116.3,13926.9,19.1
+SVR (+ Trends & FX),6,11072.6,13702.8,18.5
+SVR (+ Trends & FX),12,24872.7,27542.4,40.0
+SVR (history only),1,8159.1,9877.0,13.5
+SVR (history only),3,11799.9,14180.7,18.4
+SVR (history only),6,9389.7,11190.3,15.9
+SVR (history only),12,22988.7,26287.4,37.1
+XGBoost (+ Trends & FX),1,8454.6,10078.6,13.9
+XGBoost (+ Trends & FX),3,18804.1,21103.6,31.0
+XGBoost (+ Trends & FX),6,10924.5,14125.2,19.1
+XGBoost (+ Trends & FX),12,29945.7,32664.5,47.6
+XGBoost (history only),1,8327.4,10055.7,13.4
+XGBoost (history only),3,17322.3,19925.8,29.2
+XGBoost (history only),6,11164.0,13169.2,19.4
+XGBoost (history only),12,29509.6,30373.2,47.7

@@ -1,0 +1,6 @@
+model,other months,"peak (Jul, Aug, Dec)",mean bias %
+LSTM (history only),9.9,19.8,-9.7
+SVR (history only),12.9,11.2,-3.6
+GRU (history only),10.2,19.6,-9.7
+SVR (+ Trends & FX),14.2,12.0,-5.3
+XGBoost (history only),15.9,12.2,-4.5

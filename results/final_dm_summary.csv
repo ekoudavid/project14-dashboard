@@ -1,0 +1,4 @@
+hypothesis,"testable comparisons (h = 1, 3, 6)",A more accurate,A significantly better (p<0.05),A significantly worse (p<0.05)
+H01,3,3,3,0
+H02,15,7,0,2
+H03,3,3,3,0

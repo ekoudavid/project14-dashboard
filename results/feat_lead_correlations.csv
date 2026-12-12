@@ -1,0 +1,13 @@
+predictor,lead_months,r_yoy,r_levels
+Google Trends,0,0.36,0.68
+Google Trends,1,0.24,0.67
+Google Trends,2,0.16,0.62
+Google Trends,3,0.14,0.6
+Google Trends,6,0.3,0.75
+Google Trends,12,0.35,0.62
+Exchange rate (UGX/USD),0,-0.37,0.57
+Exchange rate (UGX/USD),1,-0.4,0.58
+Exchange rate (UGX/USD),2,-0.46,0.57
+Exchange rate (UGX/USD),3,-0.54,0.55
+Exchange rate (UGX/USD),6,-0.68,0.54
+Exchange rate (UGX/USD),12,-0.18,0.64
