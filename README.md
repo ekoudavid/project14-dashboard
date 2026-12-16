@@ -5,6 +5,8 @@
 **Supervisor:** Prof. Fred Jjunju
 **Live dashboard:** https://uganda-tourism-forecast-p14.streamlit.app
 **Code repository:** https://github.com/ekoudavid/project14-dashboard
+**Final report:** [`manuscript/Project14_Final_Report.pdf`](manuscript/Project14_Final_Report.pdf) (Word version alongside)
+**Slides:** [`presentation/Project14_Presentation.pptx`](presentation/Project14_Presentation.pptx)
 
 ## Summary
 
@@ -39,6 +41,8 @@ scripts/                  build the merged dataset and check the raw data
 results/                  every table produced by the notebooks
 figures/                  every chart produced by the notebooks
 app/                      Streamlit dashboard, user guide and screenshots
+manuscript/               final report (Word and PDF)
+presentation/             presentation slides
 data_manifest.csv         provenance: source, URL, access date, licence and checks for every raw file
 data_dictionary.csv       every variable in every data file
 requirements.txt          packages for the dashboard

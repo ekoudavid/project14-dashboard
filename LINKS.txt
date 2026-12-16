@@ -1,0 +1,18 @@
+PROJECT 14 - AI-Based Tourism Demand Forecasting for Uganda
+David Ekou, SEP26/AI&DS/0871U
+S26.CAI 7100 Foundations of Artificial Intelligence - Supervisor: Prof. Fred Jjunju
+
+Live forecast dashboard:
+https://uganda-tourism-forecast-p14.streamlit.app
+
+Code repository (GitHub):
+https://github.com/ekoudavid/project14-dashboard
+
+Inside this folder:
+- manuscript/    final report (Word and PDF)
+- presentation/  slides
+- notebooks/     notebooks 01-08 (run in order)
+- README.md      folder guide and how to reproduce the results
+
+Note: if the dashboard shows "This app has gone to sleep", click
+"Yes, get this app back up" and wait about 30 seconds.
